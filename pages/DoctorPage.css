@@ -1,0 +1,63 @@
+/* Global background should be in index.css */
+html, body {
+  min-height: 100vh;
+  margin: 0;
+  background-color: #f0f4f8;
+  font-family: Arial, sans-serif;
+}
+
+/* Page wrapper */
+.doctor-page {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding: 40px 20px;
+  box-sizing: border-box;
+}
+
+/* Container for heading + all doctor cards */
+.doctor-page-container {
+  width: 100%;
+  max-width: 800px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Doctor card */
+.doctor-card {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease;
+}
+
+.doctor-card:hover {
+  transform: translateY(-2px);
+}
+
+/* Info section */
+.doctor-info {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+/* Button */
+.profile-btn {
+  padding: 8px 14px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.profile-btn:hover {
+  background-color: #0056b3;
+}
